@@ -1,0 +1,9 @@
+window.MEDBUTRACK_CONFIG = {
+  "SUPABASE_URL": "https://aftatenebuitvlgyamnw.supabase.co",
+  "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFmdGF0ZW5lYnVpdHZsZ3lhbW53Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5Mzk5MjAsImV4cCI6MjExMzUxNTkyMH0.mQncWGyQrrkf8DaJFuftolyPQbRrb3fJ8xDm4vsn0MQ",
+  "APP_VERSION": "1.9.4",
+  "VERSION_CODE": 14,
+  "PWA_BUILD": "1.9.4.14.r69.75ee536",
+  "UPDATED_AT": "2027-01-02T17:56:28Z",
+  "PHONE_SYNCED": true
+};

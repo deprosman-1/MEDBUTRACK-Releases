@@ -1,0 +1,10 @@
+{
+  "versionCode": 14,
+  "versionName": "1.9.4",
+  "pwaBuild": "1.9.4.14.r69.75ee536",
+  "updatedAt": "2027-01-02T17:55:07Z",
+  "apkUrl": "https://github.com/deprosman-1/MEDBUTRACK-Releases/releases/latest/download/MEDBUTRACK.apk",
+  "pwaUrl": "https://deprosman-1.github.io/MEDBUTRACK-Releases/",
+  "sha256": "ada69e6e88a3866c1ee5456e6646b760210b47a99add34e4170c9704aea50134",
+  "releaseNotes": "MEDBUTRACK v1.9.4 (Build 14, release build). Install directly over the previous version to keep all saved data."
+}
